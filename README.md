@@ -52,16 +52,16 @@
 
 ## 📦 精选项目
 
-| 项目 | 简介 | 动态 |
-| --- | --- | --- |
-| [**hydra-chinese**](https://github.com/NikoCatvo/hydra-chinese) | 汉化的 Hydra 菜单，加了保存配置功能 | ![stars](https://img.shields.io/github/stars/NikoCatvo/hydra-chinese?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/hydra-chinese?style=flat-square&label=commit&color=bb9af7) |
-| [**my-blog**](https://github.com/NikoCatvo/my-blog) | Catvoの博客：Firefly-Mod + 自建 Markdown 后台 + Waline 评论 | ![stars](https://img.shields.io/github/stars/NikoCatvo/my-blog?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/my-blog?style=flat-square&label=commit&color=bb9af7) |
-| [**NodeDeck**](https://github.com/NikoCatvo/NodeDeck) | Liquid Glass 风格的 iOS 面板，管理东京 / 杭州自建节点 | ![stars](https://img.shields.io/github/stars/NikoCatvo/NodeDeck?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/NodeDeck?style=flat-square&label=commit&color=bb9af7) |
-| [**nocturne-chinese**](https://github.com/NikoCatvo/nocturne-chinese) | Nocturne 菜单简体中文汉化（Among Us 客户端模组） | ![stars](https://img.shields.io/github/stars/NikoCatvo/nocturne-chinese?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/nocturne-chinese?style=flat-square&label=commit&color=bb9af7) |
-| [**malum-chinese**](https://github.com/NikoCatvo/malum-chinese) | MalumMenu 3.3.1 简体中文汉化 | ![stars](https://img.shields.io/github/stars/NikoCatvo/malum-chinese?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/malum-chinese?style=flat-square&label=commit&color=bb9af7) |
-| [**ForceChatBox**](https://github.com/NikoCatvo/ForceChatBox) | Among Us 模组：游戏内强制显示聊天框 | ![stars](https://img.shields.io/github/stars/NikoCatvo/ForceChatBox?style=flat-square&label=stars&color=7aa2f7) ![commit](https://img.shields.io/github/last-commit/NikoCatvo/ForceChatBox?style=flat-square&label=commit&color=bb9af7) |
+<div align="center">
+  <a href="https://github.com/NikoCatvo/hydra-chinese"><img width="48%" src="https://github-readme-stats-one.vercel.app/api/pin/?username=NikoCatvo&repo=hydra-chinese&theme=tokyonight&hide_border=true" alt="hydra-chinese" /></a>
+  <a href="https://github.com/NikoCatvo/NodeDeck"><img width="48%" src="https://github-readme-stats-one.vercel.app/api/pin/?username=NikoCatvo&repo=NodeDeck&theme=tokyonight&hide_border=true" alt="NodeDeck" /></a>
+</div>
+<div align="center">
+  <a href="https://github.com/NikoCatvo/ForceChatBox"><img width="48%" src="https://github-readme-stats-one.vercel.app/api/pin/?username=NikoCatvo&repo=ForceChatBox&theme=tokyonight&hide_border=true" alt="ForceChatBox" /></a>
+  <a href="https://github.com/NikoCatvo/nocturne-chinese"><img width="48%" src="https://github-readme-stats-one.vercel.app/api/pin/?username=NikoCatvo&repo=nocturne-chinese&theme=tokyonight&hide_border=true" alt="nocturne-chinese" /></a>
+</div>
 
-更多仓库在[猫窝货架](https://github.com/NikoCatvo?tab=repositories) 🐟
+> 🐟 博客 [my-blog](https://github.com/NikoCatvo/my-blog) 仓库 421 MB，卡片服务渲染超时，直接点进去看吧；更多仓库在[猫窝货架](https://github.com/NikoCatvo?tab=repositories)。
 
 ---
 
